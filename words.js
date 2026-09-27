@@ -368,7 +368,7 @@ const WORD_DATA = {
         { japanese: "遅い,遅く", russian: "по\u0301здно" },
         { japanese: "より早く,より前に,まず,かつて", russian: "ра\u0301ньше" },
         { japanese: "遊びをする,演奏する,上演する,演じる", russian: "игра\u0301ть" },
-        { japanese: "こんにちは,おはよう", russian: "здра\u0301вствуйте" },
+        { japanese: "こんにちは,おやおや", russian: "здра\u0301вствуйте" },
         { japanese: "(тЫに対するЗдравствуйте)", russian: "здра\u0301вствуй" },
         { japanese: "ではまた明日", russian: "до за\u0301втра" },
         { japanese: "さようなら", russian: "до свида\u0301ния" }
