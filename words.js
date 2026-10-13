@@ -98,7 +98,7 @@ const WORD_DATA = {
       words: [
         { japanese: "私", russian: "я" },
         { japanese: "あなた,あなた方", russian: "вы" },
-        { japanese: "水", russian: "во\u0301да" },
+        { japanese: "水", russian: "вода\u0301" },
         { japanese: "新聞", russian: "газе\u0301та" },
         { japanese: "本", russian: "кни\u0301га" },
         { japanese: "海", russian: "мо\u0301ре" },
