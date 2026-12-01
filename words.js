@@ -440,7 +440,7 @@ const WORD_DATA = {
       id: 12,
       title: "Урок 10",
       words: [
-        { japanese: "知っていること,学問,知識", russian: "зда\u0301ние" },
+        { japanese: "建築物", russian: "зда\u0301ние" },
         { japanese: "鉛筆", russian: "каранда\u0301ш" },
         { japanese: "取っ手,ペン軸", russian: "ру\u0301чка" },
         { japanese: "一緒に,同時に", russian: "вме\u0301сте" },
